@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Harmonized neutral canvas inspired by warm travertine & crisp architectural white */
+  --color-stone-canvas: #faf8f4;
+  --color-stone-surface: #ffffff;
+  --color-stone-alt: #f2efe7;
+  --color-stone-border: #e4dfd4;
+  --color-stone-muted: #d6cfc2;
+
+  /* Official Masjid JGC logo palette: Emerald Green, Dome Gold, Wudhu Azure Blue */
+  --color-masjid-green: #076e36;
+  --color-masjid-green-dark: #055228;
+  --color-masjid-green-soft: #e7f3ec;
+  --color-masjid-gold: #f4a620;
+  --color-masjid-gold-dark: #a86506;
+  --color-masjid-gold-soft: #fef6e4;
+  --color-masjid-blue: #107cf2;
+  --color-masjid-blue-dark: #0b5bc0;
+  --color-masjid-blue-soft: #e8f3fe;
+
+  --color-masjid-ink: #152019;
+  --color-masjid-ink-muted: #505a53;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-stone-canvas);
+    color: var(--color-masjid-ink);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #076e36;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

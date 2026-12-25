@@ -1,0 +1,6 @@
+{
+  "name": "Renovasi Wudhu & Sanitasi Masjid JGC",
+  "description": "Website publik transparansi dan CMS internal program pengembangan serta renovasi fasilitas tempat wudhu dan sanitasi Masjid JGC (Jakarta Garden City).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
